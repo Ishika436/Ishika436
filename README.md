@@ -20,14 +20,6 @@
 
 ---
 
-### 🔬 Currently Working On
-
-**M.I.N.D. – Multimodal Intelligent Neural Detection System**
-
-Exploring an intelligent wearable system combining EMG, force sensors, IoT and machine learning.
-
----
-
 ### 🚀 Featured Projects
 
 | Project | Description | Technologies |
@@ -89,7 +81,7 @@ Exploring an intelligent wearable system combining EMG, force sensors, IoT and m
 
 📧 Email: ishikavyas0403@gmail.com
 
-💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/ishika-vyas-b52663377/)
+💼 LinkedIn: [Ishika Vyas](https://www.linkedin.com/in/ishika-vyas-b52663377/)
 
 🐙 GitHub: [@Ishika436](https://github.com/Ishika436)
 
