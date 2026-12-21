@@ -33,35 +33,12 @@
 
 ---
 
-### ⚙️ Tech Stack
 
-**Languages**
+### 💻 Languages & Technologies
 
-`Python` `Java` `C` `C++` `JavaScript` `SQL`
-
-**AI / ML & Data Science**
-
-`PyTorch` `Scikit-learn` `Pandas` `NumPy` `XGBoost` `Machine Learning`
-
-**Web Development**
-
-`Django` `Spring Boot` `FastAPI` `HTML` `CSS` `REST APIs` `Streamlit`
-
-**Databases**
-
-`PostgreSQL` `MongoDB` `SQLite`
-
-**Cybersecurity & Networking**
-
-`OWASP` `Burp Suite` `TCP/IP` `Linux` `Socket Programming`
-
-**IoT & Embedded Systems**
-
-`ESP32` `Arduino` `Sensor Integration`
-
-**Tools**
-
-`Git` `GitHub` `Docker` `Postman` `VS Code` `Jupyter Notebook`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,django,spring,fastapi,postgres,mongodb,sqlite,git,github,docker,linux,vscode,arduino&perline=7" />
+</p>
 
 ---
 
