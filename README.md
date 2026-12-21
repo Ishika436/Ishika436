@@ -1,122 +1,101 @@
-# Hi, I'm Ishika Vyas! 👋
+# 👋 Hey, I'm Ishika Vyas!
 
-### Computer Engineering Student | AI/ML Enthusiast | Software Developer
+### 💻 Computer Engineering Student | AI/ML Developer | Software Engineer
 
-I'm a Computer Engineering student at **K. J. Somaiya Institute of Technology**, passionate about developing innovative, practical and research-oriented technology solutions.
+> Building intelligent solutions, exploring emerging technologies, and turning ideas into real-world applications.
 
-- 💻 Interested in AI/ML, Software Development, Cybersecurity and IoT.
-- 🔬 Enjoy building projects that combine multiple technologies to solve real-world problems.
-- 🚀 Participated in hackathons, internships and open-source initiatives.
-- 🌱 Always learning, experimenting and exploring new technologies.
+🎓 **K. J. Somaiya Institute of Technology** | B.Tech Computer Engineering (2024–2028)
+
 
 ---
 
-## 🛠️ Technical Skills
+### 🧑‍💻 About Me
 
-**Programming Languages**
+- 🔭 Exploring AI/ML, Full-Stack Development, IoT and Cybersecurity.
+- 🌱 Learning advanced machine learning and intelligent system development.
+- 🚀 Building research-oriented projects combining software and hardware.
+- 🏆 Hackathon participant | Top 15 – Tata Strive Code Odyssey.
+- 🤝 Contributor Mentee – GirlScript Summer of Code.
+- 💡 Interested in innovation, research and open-source development.
 
-Python • Java • C • C++ • JavaScript • SQL
+---
 
-**AI & Machine Learning**
+### 🔬 Currently Working On
 
-Machine Learning • Deep Learning • Predictive Modelling • Regression • Classification • Time-Series Forecasting • PyTorch • Scikit-learn • XGBoost
+**M.I.N.D. – Multimodal Intelligent Neural Detection System**
+
+Exploring an intelligent wearable system combining EMG, force sensors, IoT and machine learning.
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|:---|:---|:---|
+| **ParkinSense** | Multimodal Parkinson's assessment using speech and handwriting | Python, PyTorch, FastAPI |
+| **KIAAR-AgroWeather** | Localized 7-day temperature forecasting | Python, ML, XGBoost |
+| **SmartGlove** | Gesture-to-text and speech assistive glove | ESP32, Arduino, Sensors |
+| **JalDrishti** | Groundwater resource monitoring | Data Analytics, DWLR |
+| **VoxMed** | AI-powered voice-based health monitoring | Python, ML |
+| **GenBridge** | Senior citizen assistance platform | Django, PostgreSQL |
+
+---
+
+### ⚙️ Tech Stack
+
+**Languages**
+
+`Python` `Java` `C` `C++` `JavaScript` `SQL`
+
+**AI / ML & Data Science**
+
+`PyTorch` `Scikit-learn` `Pandas` `NumPy` `XGBoost` `Machine Learning`
 
 **Web Development**
 
-Django • Spring Boot • FastAPI • REST APIs • HTML • CSS • Streamlit
+`Django` `Spring Boot` `FastAPI` `HTML` `CSS` `REST APIs` `Streamlit`
 
 **Databases**
 
-PostgreSQL • MongoDB • SQLite • H2
+`PostgreSQL` `MongoDB` `SQLite`
 
 **Cybersecurity & Networking**
 
-Ethical Hacking • OWASP • Web Application Security • Burp Suite • TCP/IP • Socket Programming
+`OWASP` `Burp Suite` `TCP/IP` `Linux` `Socket Programming`
 
 **IoT & Embedded Systems**
 
-ESP32 • Arduino • Sensor Integration • Hardware Prototyping
+`ESP32` `Arduino` `Sensor Integration`
 
-**Tools & Platforms**
+**Tools**
 
-Git • GitHub • Linux • Ubuntu • Docker • Postman • VS Code • Jupyter Notebook • Power BI
-
----
-
-## 🚀 Featured Projects
-
-### 1. ParkinSense – Multimodal Parkinson's Assessment System
-AI/ML | Python | PyTorch | FastAPI | SQLite
-
-- Developed a multimodal assessment application integrating speech recognition, handwriting recognition and spiral drawing analysis.
-- Combined Wav2Vec2, TrOCR and CNN-based approaches for research-oriented monitoring.
-- Implemented patient session tracking and interactive progress visualisations.
-
-### 2. KIAAR-AgroWeather – Localized 7-Day Weather Forecasting
-Machine Learning | Python | Time-Series Forecasting
-
-- Developed a localized temperature forecasting system for KIAAR Agro Farm, Karnataka.
-- Explored machine learning-based forecast correction and predictive modelling.
-
-### 3. SmartGlove – Assistive IoT System
-ESP32 | Arduino | Flex Sensors | MPU6050
-
-- Developed a real-time gesture recognition glove.
-- Converts hand gestures into text and speech to support accessible communication.
-
-### 4. VoxMed – AI-Powered Health Monitoring
-Python | Machine Learning | Hackathon
-
-- Developed an application concept for continuous, non-invasive health monitoring using daily voice recordings.
-
-### 5. GenBridge – Community Support Platform
-Web Development | PostgreSQL
-
-- Built a platform connecting senior citizens with helpers for everyday tasks.
-
-### 6. JalDrishti – Groundwater Monitoring
-Smart India Hackathon | Data Analytics
-
-- Developed a solution for groundwater resource monitoring using DWLR data.
+`Git` `GitHub` `Docker` `Postman` `VS Code` `Jupyter Notebook`
 
 ---
 
-## 🏆 Hackathons & Achievements
+### 🏆 Achievements & Experience
 
-- **Tata Strive Hackathon – Code Odyssey:** Top 15 Teams.
-- **Smart India Hackathon:** Worked on JalDrishti, a groundwater monitoring solution.
-- **GirlScript Summer of Code:** Contributor Mentee – AI/Agents and Open Source Tracks.
-- **CSI KJSIT:** Technical Team Member and Event Head.
-
----
-
-## 💼 Experience
-
-- **Django Developer Intern** – Pythonic Labs
-- **Web Developer Intern** – Skill Craft Technology
-- **Python & ML Winter Internship** – KJSIT & Claidroid Technologies
-- **Java & Spring Boot Summer Internship** – KJSIT
+- 🥇 Top 15 Teams – Tata Strive Hackathon, Code Odyssey.
+- 🇮🇳 Smart India Hackathon – JalDrishti.
+- 🌐 GirlScript Summer of Code – Contributor Mentee.
+- 💻 Django Developer Intern – Pythonic Labs.
+- 🤖 Python & ML Winter Internship – KJSIT & Claidroid Technologies.
+- ☕ Java & Spring Boot Summer Internship – KJSIT.
 
 ---
 
-## 📊 What I Enjoy Working On
 
-- Building AI-powered applications.
-- Exploring machine learning research and predictive analytics.
-- Developing full-stack software solutions.
-- Combining IoT, sensors and intelligent systems.
-- Exploring cybersecurity and emerging technologies.
-
----
-
-## 🤝 Let's Connect!
+### 📫 Connect With Me
 
 📧 Email: ishikavyas0403@gmail.com
 
-💼 LinkedIn: [IshikaVyas](https://www.linkedin.com/in/ishika-vyas-b52663377/)
+💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/ishika-vyas-b52663377/)
 
 🐙 GitHub: [@Ishika436](https://github.com/Ishika436)
 
 ---
 
-*"Building, learning and innovating one project at a time."* 🚀
+### ✨ A Little About My Journey
+
+*Learn. Build. Experiment. Innovate.*
+
