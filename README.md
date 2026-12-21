@@ -113,7 +113,7 @@ Smart India Hackathon | Data Analytics
 
 📧 Email: ishikavyas0403@gmail.com
 
-💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/ishika-vyas-b52663377/)
+💼 LinkedIn: [IshikaVyas](https://www.linkedin.com/in/ishika-vyas-b52663377/)
 
 🐙 GitHub: [@Ishika436](https://github.com/Ishika436)
 
