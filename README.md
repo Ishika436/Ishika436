@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Ishika Vyas!
 
-### 💻 Computer Engineering Student | AI/ML Developer | Software Engineer
+### 💻 Computer Engineering Student | AI/ML Developer | Software Engineer |Cybersecurity Enthusiast
 
 > Building intelligent solutions, exploring emerging technologies, and turning ideas into real-world applications.
 
